@@ -47,16 +47,25 @@ uv sync --extra plot  # include matplotlib/numpy for PNG output
 
 Create a Strava API application at https://www.strava.com/settings/api. Set the **Authorization Callback Domain** to `localhost`.
 
-Edit `config.py` and fill in your credentials:
+Copy the provided template and fill in your credentials:
 
-```python
-STRAVA_CLIENT_ID     = "YOUR_CLIENT_ID"
-STRAVA_CLIENT_SECRET = "YOUR_CLIENT_SECRET"
+```bash
+cp .env.example .env
 ```
+
+Then edit `.env`:
+
+```
+STRAVA_CLIENT_ID=123456
+STRAVA_CLIENT_SECRET=abc123...
+STRAVA_REDIRECT_URI=http://localhost:8080/callback
+```
+
+`.env` is gitignored and never committed — your credentials stay local only.
 
 ### 3. Configure your rider parameters
 
-Also in `config.py`:
+Edit `config.py`:
 
 ```python
 # Rider & bike
