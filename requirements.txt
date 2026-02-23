@@ -1,0 +1,6 @@
+# Required
+requests>=2.31.0
+
+# Optional — only needed for power_curve.py --plot
+# matplotlib>=3.8.0
+# numpy>=1.26.0
